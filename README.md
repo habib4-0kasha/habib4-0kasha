@@ -13,7 +13,7 @@
 - Studying BSc Computer Science with a Cybersecurity specialization at UOWD
 - 1st Place - Khalifa University Digital Forensics Competition, awarded by H.E. Dr. Mohamed Hamad Al-Kuwaiti
 - Google Cybersecurity Certificate, Blue Team Junior Analyst Pathway, SAP S/4HANA Cloud Public Edition
-- Building a DFIR project portfolio, with a current focus on AI agents for security investigations
+- Building a DFIR project portfolio
 
 ---
 
