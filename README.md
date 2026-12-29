@@ -2,7 +2,6 @@
 
 <p align="center">
   Cybersecurity Student @ University of Wollongong in Dubai <br>
-  Former Cybersecurity Intern @ CyberKnight <br>
   Passionate about Digital Forensics & Incident Response (DFIR)
 </p>
 
